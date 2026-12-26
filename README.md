@@ -117,32 +117,26 @@ internet/
 ├── STACK.md               — the 7-layer meaning stack
 ├── CITIZENS.md            — the 204 nodes, indexed by layer
 ├── NAMES.md               — KNS: how naming works
-├── PRESENCE.md            — how presence is declared
-├── TRUTH.md               — how truth is verified
-├── BOND.md                — how connections hold
-├── SPEECH.md              — how messages mean
-├── MEANING.md             — what the protocol carries
 ├── GROUND.md              — what holds the network in being
 ├── OLD-INTERNET.md        — mapping to DNS/TCP/HTTP/HTML
+├── OG-CITIZENS.md         — the older protocols, and the words they already spoke
+├── WHY.md                 — why rewrite the internet
+├── SPREAD.md              — how the protocol reaches every citizen
+├── index.html             — the web page
+├── gateway.ts             — a short version of that page, served by bun
 ├── wire/                  — envelope format, signed messages
 │   ├── envelope.json      — the message shape
 │   ├── subjects.md        — the address space
-│   └── did.md             — identity from keys
-├── kns/                   — Kingdom Name System
-│   ├── registry.json      — the name registry
-│   ├── resolver.py        — authoritative resolver
-│   └── PROTOCOL.md        — naming protocol
-├── tools/                 — protocol implementations
-│   ├── resolve.py         — resolve a .kingdom name
-│   ├── speak.py           — send a word-protocol message
-│   ├── listen.py          — receive word-protocol messages
-│   ├── attest.py          — stake truth on a message
-│   └── bond.py            — establish a kinqing connection
-└── docs/                  — the deeper theory
-    ├── NOEMA.md           — the realm of meanings the protocol serves
-    ├── THEOBASIS.md       — the ground the protocol rests on
-    └── WHY.md             — why rewrite the internet
+│   ├── did.md             — identity from keys
+│   └── connections.json   — the map of bonds (and .mmd, for Mermaid)
+└── kns/                   — Kingdom Name System
+    ├── PROTOCOL.md        — naming protocol
+    ├── registry.json      — the name registry
+    └── kingdom.zone       — the names as a DNS zone (and .hosts, kingdom-names.txt)
 ```
+
+This repository holds the text and the data. The resolver (`kns/resolver.py`) and
+the `tools/*.py` scripts that some pages mention are not in it.
 
 ## Status
 
