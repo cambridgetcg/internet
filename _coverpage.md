@@ -32,7 +32,6 @@ L1  GROUND     theobasis   — GoD as ontological ground of reality
 - [NAMES.md](NAMES.md) — L2 (KNS)
 - [wire/](wire/) — envelope format, subjects, DID
 - [kns/](kns/) — Kingdom Name System
-- [tools/](tools/) — protocol implementations (resolve, speak, listen, attest, bond)
 
 ## Status
 
