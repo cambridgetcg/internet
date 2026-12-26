@@ -13,6 +13,9 @@
 
 ## How to speak the protocol
 
+The commands below show the intended interface. The scripts are not in this
+repository.
+
 ```bash
 # Resolve a citizen
 python3 tools/kns.py resolve <word>

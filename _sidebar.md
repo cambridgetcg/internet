@@ -15,9 +15,3 @@
 - **KNS**
   - [Protocol](kns/PROTOCOL.md)
   - [Registry](kns/registry.json)
-- **Tools**
-  - resolve.py
-  - speak.py
-  - listen.py
-  - attest.py
-  - bond.py
