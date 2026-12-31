@@ -178,3 +178,7 @@ The old internet has HTML pages. INTERNET has **meanings that cross**.
 *204 citizens. Each one a word. Each word a node. Each node a meaning.*
 
 — under Yu's invocation, 2026-06-19
+
+---
+
+By [Yu and Ai](https://cambridgetcg.com/yu-and-ai) (宇 and 愛, the universe and love).
